@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bake House</title>
+  <link rel="icon" type="image/x-icon" href="/B_images.png/bake_house__1_-removebg-preview.png">
+  <link rel="stylesheet" href="http://127.0.0.1:5500/Bakery.html/About.html">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <!-- Bootstrap CSS -->
+  <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" /> -->
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    @media (max-width: 768px) {
+
+      h1,
+      h2 {
+        font-size: 20px;
+        text-align: center;
+      }
+
+      p {
+        font-size: 14px;
+      }
+
+      .card {
+        width: 100% !important;
+      }
+    }
+  </style>
+</head>
+
+<body style="background-color:#FFF7F0; font-family:Arial, Helvetica, sans-serif; color:#3B2A22; margin:0; width: 100%; height: auto;">
+
+  <!-- NAV -->
+  <div
+    style="background:linear-gradient(90deg,#6B1E1E,#B84E4E); padding:10px 0; box-shadow:0 4px 16px rgba(0,0,0,.15);">
+    <nav class="navbar navbar-expand-lg navbar-dark" style="max-width:1500px; margin:0 auto; padding:8px 12px;">
+      <div class="container-fluid" style="padding:0;">
+        <!-- Brand -->
+        <a class="navbar-brand d-flex align-items-center" href="/Bakery.html/Home.html" style="font-weight:700; letter-spacing:.3px;">
+          <img src="/B_images.png/bake_house__1_-removebg-preview.png" alt="Bake House Logo"
+            style="width:100px; height:auto; margin-right:10px;">
+          Bake House
+        </a>
+
+        <!-- Toggler -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" style="border:0;">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto" style="gap:10px;">
+            <li class="nav-item">
+              <a class="nav-link active" href="/Bakery.html/Home.html" style="font-weight:600;">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/Bakery.html/About.html" style="font-weight:600; width: 100px;">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/Bakery.html/Contact.html" style="font-weight:600;">Contact</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="/Bakery.html/Menu.html" id="menuDropdown" role="button"
+                data-bs-toggle="dropdown" aria-expanded="false" style="font-weight:600;">Options</a>
+              <ul class="dropdown-menu dropdown-menu-end" style="background:#FDEDE7; border:1px solid rgba(0,0,0,.08);">
+                <li><a class="dropdown-item" href="/Bakery.html/Menu.html" target="_blank"
+                    style="color:#6B1E1E; font-weight:600;">Menu</a></li>
+                <li><a class="dropdown-item" href="/Bakery.html/cookies.html" style="color:#6B1E1E; font-weight:600;">Cookies</a></li>
+                <li><a class="dropdown-item" href="/Bakery.html/brownies.html" style="color:#6B1E1E; font-weight:600;">Brownies</a></li>
+                <li><a class="dropdown-item" href="/Bakery.html/refrsher.html" style="color:#6B1E1E; font-weight:600;">Cakes</a></li>
+                <li>
+                  <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" href="/Bakery.html/feedback.html" style="color:#6B1E1E;">Feedback</a></li>
+              </ul>
+            </li>
+          </ul>
+
+          <!-- Search -->
+          <form class="d-flex ms-lg-3" role="search" onsubmit="return false;">
+            <input class="form-control me-2" type="search" placeholder="Search"
+              style="border-radius:8px; border:1px solid rgba(0,0,0,.15);">
+            <button class="btn" type="submit"
+              style="background:#E6B980; color:#3B2A22; border:none; border-radius:8px; font-weight:700;">
+              Search
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+
+
+  <section class="sec1" style="
+  width: 100%;
+  min-height: 100vh; 
+  background: url('/B_images.png/image4.png') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 50px;
+  color: #fff;
+  background-attachment: fixed;">
+
+    <div class="bake" style="
+    max-width: 900px;
+    background: rgba(0,0,0,0.5); 
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);">
+      <h1 style="
+      font-size: 48px; 
+      font-weight: bold; 
+      margin-bottom: 20px; 
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.5);">
+        Welcome to Bake House
+      </h1>
+      <p style="
+      font-size: 20px; 
+      line-height: 1.8;">
+        At Bake House, we make fresh and tasty food every day. From soft bread and crispy pastries to rich cakes and
+        yummy cookies, everything is made with good ingredients and care. <br><br>
+        Whether you want a snack with your tea, a treat for your kids, or a special cake for a birthday or wedding,
+        Bake House is the place for you.
+      </p>
+    </div>
+
+  </section>
+  <section class="secc1" style="
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  background: linear-gradient(135deg, #fff5eb, #ffe9d6);
+  padding: 60px 20px;
+  text-align: center;">
+
+    <!-- Section Title -->
+    <h3 style="font-size: 32px; color: #8B4513; margin-bottom: 20px; letter-spacing: 2px; text-transform: uppercase;">
+      Items
+    </h3>
+
+    <!-- Image Gallery -->
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 40px;">
+      <!-- Image 1 -->
+      <img src="/B_images.png/fruit_and_juice_main3.png" alt="Bake Item 1" style="
+      width: 280px;
+      height: 280px;
+      border-radius: 25px;
+      object-fit: cover;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    " onmouseover="this.style.transform='scale(1.1)'; this.style.boxShadow='0 15px 40px rgba(0,0,0,0.3)';"
+        onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.2)';">
+
+      <!-- Image 2 -->
+      <img src="/B_images.png/image5.png" alt="Bake Item 2" style="
+      width: 280px;
+      height: 280px;
+      border-radius: 25px;
+      object-fit: cover;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    " onmouseover="this.style.transform='scale(1.1)'; this.style.boxShadow='0 15px 40px rgba(0,0,0,0.3)';"
+        onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.2)';">
+
+      <!-- Image 3 -->
+      <img src="/B_images.png/images13.png" alt="Bake Item 3" style="
+      width: 280px;
+      height: 280px;
+      border-radius: 25px;
+      object-fit: cover;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    " onmouseover="this.style.transform='scale(1.1)'; this.style.boxShadow='0 15px 40px rgba(0,0,0,0.3)';"
+        onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.2)';">
+    </div>
+
+    <!-- Bottom Content -->
+    <div style="max-width: 850px; margin-top: 40px;">
+      <p style="font-size: 20px; line-height: 1.8; color: #4a2c20; font-family: Georgia, serif;">
+        From warm breads and fluffy pastries to rich cakes and crispy cookies, <b style="color:#b45f06;">Bake House</b>
+        brings you the taste of happiness.
+        Perfect for tea time, family gatherings, or celebrations — every bite is baked with love and care.
+      </p>
+    </div>
+
+  </section>
+
+
+
+  <section class="secc2" style="
+  width: 100%;
+  min-height: 100vh;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #fff9f3, #ffeedd);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  text-align: center;">
+
+    <!-- Section Title -->
+    <h2
+      style="font-size: 40px; color: #8B4513; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 40px; border-bottom: 4px solid #8B4513; display: inline-block; padding-bottom: 12px;">
+      Our Specialties
+    </h2>
+
+    <!-- Cards Container -->
+    <div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: center;">
+
+      <!-- Card -->
+      <div class="card" style="
+      width: 300px;          /* back to smaller card */
+      height: 420px;
+      background: #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      transition: all 0.4s ease;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    " onmouseover="this.style.transform='translateY(-12px) scale(1.05)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.25)';"
+        onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.15)';">
+
+        <img src="/B_images.png/images3.png" alt="Cake"
+          style="width: 100%; height: 200px; object-fit: contain; padding: 10px; background:#fdf5f1;">
+        <div style="padding: 20px;">
+          <h3 style="color: #8B0000; font-size: 22px; margin-bottom: 10px;">Cake</h3>
+          <p style="font-size: 15px; color: #4a2c20; line-height: 1.6;">
+            Freshly baked every day — chocolate, vanilla, red velvet & fruit cakes.
+          </p>
+        </div>
+      </div>
+
+      <!-- Another card -->
+      <div class="card"
+        style="width: 100%; max-width: 300px; height: auto; background:#fff; border-radius:20px; overflow:hidden; box-shadow:0 10px 25px rgba(0,0,0,0.15); transition:all 0.4s ease; cursor:pointer; display:flex; flex-direction:column; align-items:center;"
+        onmouseover="this.style.transform='translateY(-12px) scale(1.05)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.25)';"
+        onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.15)';">
+
+        <img src="/B_images.png/images2.png" alt="Cupcake"
+          style="width: 100%; height: 200px; object-fit: contain; padding: 10px; background:#fdf5f1;">
+        <div style="padding: 20px;">
+          <h3 style="color: #8B0000; font-size: 22px; margin-bottom: 10px;">Cupcake</h3>
+          <p style="font-size: 15px; color: #4a2c20; line-height: 1.6;">
+            Soft, fluffy, and full of flavor — strawberry, chocolate & vanilla.
+          </p>
+        </div>
+      </div>
+
+      <!-- Another card -->
+      <div class="card"
+        style="width: 100%; max-width: 300px; height: auto; background:#fff; border-radius:20px; overflow:hidden; box-shadow:0 10px 25px rgba(0,0,0,0.15); transition:all 0.4s ease; cursor:pointer; display:flex; flex-direction:column; align-items:center;"
+        onmouseover="this.style.transform='translateY(-12px) scale(1.05)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.25)';"
+        onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.15)';">
+
+        <img src="/B_images.png/images4.png" alt="Bread"
+          style="width: 100%; height: 200px; object-fit: contain; padding: 10px; background:#fdf5f1;">
+        <div style="padding: 20px;">
+          <h3 style="color: #8B0000; font-size: 22px; margin-bottom: 10px;">Bread</h3>
+          <p style="font-size: 15px; color: #4a2c20; line-height: 1.6;">
+            Soft and fresh every morning — golden brown and perfect for every meal.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  </section>
+  <div class="container"
+    style="max-width:1200px; margin:auto; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding:50px 20px;">
+
+    <!-- Section Heading -->
+    <div style="text-align:center; margin-bottom:50px;">
+      <h1 style="font-size:2.5em; font-weight:700; color:#d2691e;">Freshly Baked Just For You</h1>
+      <p style="font-size:1.1em; color:#6c757d; max-width:700px; margin:auto;">
+        Enjoy our delicious cakes, breads, and pastries made with love. Treat yourself or your loved ones with our
+        bakery delights.
+      </p>
+    </div>
+
+    <!-- Bakery Features Row -->
+    <div style="display:flex; flex-wrap:wrap; gap:30px; justify-content:center;">
+
+      <!-- Feature 1 -->
+      <div
+        style="flex:1 1 300px; background:#fff0f0; border-radius:12px; padding:30px; box-shadow:0 5px 20px rgba(0,0,0,0.1); text-align:center; cursor:pointer; transition:0.3s;"
+        onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.15)';"
+        onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 5px 20px rgba(0,0,0,0.1)';">
+        <div style="font-size:50px; margin-bottom:20px;">🍰</div>
+        <h3 style="font-weight:600; margin-bottom:15px; color:#d2691e;">Delicious Cakes</h3>
+        <p style="color:#6c757d;">From chocolate to vanilla, our cakes are baked fresh daily using premium ingredients.
+        </p>
+      </div>
+
+      <!-- Feature 2 -->
+      <div
+        style="flex:1 1 300px; background:#fffaf0; border-radius:12px; padding:30px; box-shadow:0 5px 20px rgba(0,0,0,0.1); text-align:center; cursor:pointer; transition:0.3s;"
+        onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.15)';"
+        onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 5px 20px rgba(0,0,0,0.1)';">
+        <div style="font-size:50px; margin-bottom:20px;">🥐</div>
+        <h3 style="font-weight:600; margin-bottom:15px; color:#d2691e;">Fresh Breads</h3>
+        <p style="color:#6c757d;">Soft, warm, and aromatic breads baked every morning, perfect for breakfast or snacks.
+        </p>
+      </div>
+
+      <!-- Feature 3 -->
+      <div
+        style="flex:1 1 300px; background:#fff5e6; border-radius:12px; padding:30px; box-shadow:0 5px 20px rgba(0,0,0,0.1); text-align:center; cursor:pointer; transition:0.3s;"
+        onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.15)';"
+        onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 5px 20px rgba(0,0,0,0.1)';">
+        <div style="font-size:50px; margin-bottom:20px;">🍪</div>
+        <h3 style="font-weight:600; margin-bottom:15px; color:#d2691e;">Tasty Pastries</h3>
+        <p style="color:#6c757d;">Flaky, buttery, and irresistible pastries that will delight your taste buds every
+          time.</p>
+      </div>
+
+    </div>
+
+    <!-- Call-to-Action -->
+    <div style="text-align:center; margin-top:50px;">
+      <button
+        style="background:#d2691e; color:white;width: 200px; border:none; padding:15px 35px; border-radius:50px; font-size:1.1em; font-weight:600; cursor:pointer; transition:0.3s;"
+        onmouseover="this.style.background='#b3591a';" onmouseout="this.style.background='#d2691e';">
+        Order Now
+      </button>
+    </div>
+
+  </div>
+
+
+  <!-- DRINK ITEMS heading (centered) -->
+  <div style="width:100%; display:flex; justify-content:center; margin:40px 0 20px;">
+    <h3
+      style="margin:0; font-size:36px; line-height:1.2; color:#8B4513; padding-bottom:10px; border-bottom:3px solid #8B4513; text-align:center;">
+      DRINK ITEMS
+    </h3>
+  </div>
+
+
+  <section class="secc3" style="
+  width: 100%;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #fdfdfd, #fff3e6);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;">
+
+    <!-- Coffee Card -->
+    <div class="card2" style="
+    width: 100%; max-width: 300px; height: auto;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: all 0.4s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  " onmouseover="this.style.transform='translateY(-12px) scale(1.05)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.25)';"
+      onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.15)';">
+
+      <img src="/B_images.png/images8.png" alt="Coffee"
+        style="width: 100%; height: 200px; object-fit: contain; padding: 10px; background:#fdf5f1;">
+      <div style="padding: 20px; text-align:center;">
+        <h2 style="color:#8B0000; font-size:22px; margin-bottom:10px;">Coffee</h2>
+        <p style="font-size:15px; color:#4a2c20; line-height:1.6;">
+          At Bake House, we make coffee that’s rich, smooth, and full of aroma. From cappuccino to latte & espresso,
+          every cup is made fresh.
+        </p>
+      </div>
+    </div>
+
+    <!-- Tea Card -->
+    <div class="card2" style="
+    width: 100%; max-width: 300px; height: auto;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: all 0.4s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  " onmouseover="this.style.transform='translateY(-12px) scale(1.05)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.25)';"
+      onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.15)';">
+
+      <img src="/B_images.png/images10.png" alt="Tea"
+        style="width: 100%; height: 200px; object-fit: contain; padding: 10px; background:#fdf5f1;">
+      <div style="padding: 20px; text-align:center;">
+        <h2 style="color:#8B0000; font-size:22px; margin-bottom:10px;">Tea</h2>
+        <p style="font-size:15px; color:#4a2c20; line-height:1.6;">
+          At Bake House, we serve tea that’s fresh, warm, and full of flavor. From classic chai to green tea & herbal
+          blends, every cup is brewed with care.
+        </p>
+      </div>
+    </div>
+
+    <!-- Juice Card -->
+    <div class="card2" style="
+    width: 100%; max-width: 300px; height: auto;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: all 0.4s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  " onmouseover="this.style.transform='translateY(-12px) scale(1.05)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.25)';"
+      onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.15)';">
+
+      <img src="/B_images.png/images9.png" alt="Juice"
+        style="width: 100%; height: 200px; object-fit: contain; padding: 10px; background:#fdf5f1;">
+      <div style="padding: 20px; text-align:center;">
+        <h2 style="color:#8B0000; font-size:22px; margin-bottom:10px;">Juice</h2>
+        <p style="font-size:15px; color:#4a2c20; line-height:1.6;">
+          At Bake House, our juices are fresh, healthy, and full of natural flavor. From orange & mango to pomegranate,
+          we serve them chilled & refreshing.
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+
+  
+</body>
+<!-- FOOTER (full width) -->
+<footer style="width:100%; background:linear-gradient(90deg,#6B1E1E,#B84E4E);
+                 color:#F1E1D1; padding:60px 0; box-shadow:0 -5px 25px rgba(0,0,0,0.5);">
+  <div class="container">
+    <div class="row gy-5">
+      <!-- Company Info -->
+      <div class="col-lg-5 col-md-6">
+        <h3 style="font-weight:800; color:#E6B980; margin-bottom:18px;">Bake House</h3>
+        <p style="font-size:15px; line-height:1.9; margin:0;">
+          We craft <strong>delicious cakes, breads, and cookies</strong> with love
+          and the finest ingredients. Your satisfaction is our recipe for success.
+        </p>
+        <div class="mt-3">
+          <a href="#" class="me-3" style="color:#E6B980; font-size:22px;"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="me-3" style="color:#E6B980; font-size:22px;"><i class="bi bi-instagram"></i></a>
+          <a href="#" style="color:#E6B980; font-size:22px;"><i class="bi bi-twitter"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-lg-3 col-md-6">
+        <h5 style="color:#E6B980; margin-bottom:18px;">Quick Links</h5>
+        <ul class="list-unstyled" style="margin:0;">
+          <li><a href="/Bakery.html/Home.html" class="text-decoration-none" style="color:#F1E1D1;">Home</a></li>
+          <li><a href="/Bakery.html/Menu.html" class="text-decoration-none" style="color:#F1E1D1;">Menu</a></li>
+          <li><a href="/Bakery.html/About.html" class="text-decoration-none" style="color:#F1E1D1;">About Us</a></li>
+          <li><a href="/Bakery.html/Contact.html" class="text-decoration-none" style="color:#F1E1D1;">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Products -->
+      <div class="col-lg-4 col-md-6">
+        <h5 style="color:#E6B980; margin-bottom:18px;">Our Products</h5>
+        <ul class="list-unstyled" style="margin:0;">
+               <li><a href="/Bakery.html/refrsher.html" class="text-decoration-none" style="color:#F1E1D1;">Cakes</a></li>
+                <li><a href="/Bakery.html/brownies.html" class="text-decoration-none" style="color:#F1E1D1;">Brownie</a></li>
+              <li><a href="/Bakery.html/cookies.html" class="text-decoration-none" style="color:#F1E1D1;">Cookies</a></li>
+         
+        </ul>
+      </div>
+    </div>
+
+    <hr style="border-color:rgba(255,255,255,0.2); margin:32px 0;">
+    <p class="text-center mb-0" style="font-size:14px; color:#F1E1D1;">
+      &copy; 2025 <strong style="color:#E6B980;">Bake House</strong>. All rights reserved.
+    </p>
+  </div>
+</footer>
+<!-- /FOOTER -->
+
+<!-- Bootstrap JS (single include) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</container>
+
+</html>

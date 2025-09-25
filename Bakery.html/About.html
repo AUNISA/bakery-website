@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bake House</title>
+  <link rel="icon" type="image/x-icon" href="/B_images.png/bake_house__1_-removebg-preview.png">
+  <link rel="stylesheet" href="http://127.0.0.1:5500/Bakery.html/About.html">
+
+  <!-- Bootstrap (single, consistent version) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body style="background-color:#FFF7F0; font-family:Arial, Helvetica, sans-serif; color:#3B2A22; margin:0;">
+
+  <!-- NAV -->
+  <div
+    style="background:linear-gradient(90deg,#6B1E1E,#B84E4E); padding:10px 0; box-shadow:0 4px 16px rgba(0,0,0,.15);">
+    <nav class="navbar navbar-expand-lg navbar-dark" style="max-width:1500px; margin:0 auto; padding:8px 12px;">
+      <div class="container-fluid" style="padding:0;">
+        <!-- Brand -->
+        <a class="navbar-brand d-flex align-items-center" href="#" style="font-weight:700; letter-spacing:.3px;">
+          <img src="/B_images.png/bake_house__1_-removebg-preview.png" alt="Bake House Logo"
+            style="width:100px; height:auto; margin-right:10px;">
+          Bake House
+        </a>
+
+        <!-- Toggler -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" style="border:0;">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto" style="gap:10px;">
+            <li class="nav-item">
+              <a class="nav-link active" href="/Bakery.html/Home.html" style="font-weight:600;">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/Bakery.html/About.html" style="font-weight:600;">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/Bakery.html/Contact.html" style="font-weight:600;">Contact</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="/Bakery.html/Menu.html" id="menuDropdown" role="button"
+                data-bs-toggle="dropdown" aria-expanded="false" style="font-weight:600;">Options</a>
+              <ul class="dropdown-menu dropdown-menu-end" style="background:#FDEDE7; border:1px solid rgba(0,0,0,.08);">
+                <li><a class="dropdown-item" href="/Bakery.html/Menu.html" target="_blank"
+                    style="color:#6B1E1E; font-weight:600;">Menu</a></li>
+                <li><a class="dropdown-item" href="/Bakery.html/cookies.html" style="color:#6B1E1E; font-weight:600;">Cookies</a></li>
+                <li><a class="dropdown-item" href="/Bakery.html/brownies.html" style="color:#6B1E1E; font-weight:600;">Brownies</a></li>
+                <li><a class="dropdown-item" href="/Bakery.html/refrsher.html" style="color:#6B1E1E; font-weight:600;">Cakes</a></li>
+                <li>
+                  <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" href="/Bakery.html/feedback.html" style="color:#6B1E1E;">Feedback</a></li>
+              </ul>
+            </li>
+              
+            
+          </ul>
+
+          <!-- Search -->
+          <form class="d-flex ms-lg-3" role="search" onsubmit="return false;">
+            <input class="form-control me-2" type="search" placeholder="Search"
+              style="border-radius:8px; border:1px solid rgba(0,0,0,.15);">
+            <button class="btn" type="submit"
+              style="background:#E6B980; color:#3B2A22; border:none; border-radius:8px; font-weight:700;">
+              Search
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <!-- /NAV -->
+
+  <main style="display:block;">
+
+    <!-- HERO CARD -->
+    <div class="card mb-4" style="border-radius:30px; overflow:hidden; max-width:1200px; margin:60px auto;
+                box-shadow:0 12px 35px rgba(107,30,30,0.35), 0 0 25px rgba(184,78,78,0.25); background:#FFF;">
+      <img src="/B_images.png/download7.png" class="card-img-top" alt="Bake House showcase"
+        style="height:600px; object-fit:cover; width:100%;">
+      <div class="card-body" style="text-align:center; padding:50px; background:#FFF7F0;">
+        <h5 class="card-title"
+          style="font-size:38px; font-weight:800; color:#6B1E1E; margin-bottom:22px; text-shadow:2px 2px 6px rgba(107,30,30,.25);">
+          Our Promise
+        </h5>
+        <p class="card-text" style="font-size:20px; color:#3B2A22; line-height:1.9; max-width:900px; margin:0 auto;">
+          We believe in <strong style="color:#B84E4E;">authentic taste</strong>, warm service,
+          and creating moments that feel like home. Step inside
+          <span style="color:#6B1E1E; font-weight:700;">Bake House</span> and enjoy the aroma,
+          the flavor, and the love in every bite.
+        </p>
+      </div>
+    </div>
+    <!-- /HERO CARD -->
+
+    <!-- FEATURE BOXES -->
+    <div style="display:flex; flex-wrap:wrap; gap:20px; max-width:950px; margin:40px auto;">
+
+      <!-- Box 1 -->
+      <div onmouseover="this.style.boxShadow='0 10px 28px rgba(107,30,30,0.28), 0 0 18px rgba(184,78,78,0.22)';"
+        onmouseout="this.style.boxShadow='inset 0 0 0 rgba(0,0,0,0)';"
+        style="width:calc(50% - 10px); background:#FFFFFF; border-radius:16px; overflow:hidden;
+                  box-shadow:inset 0 0 0 rgba(0,0,0,0); transition:box-shadow .35s ease; text-align:center; border:1px solid rgba(0,0,0,.06);">
+        <img src="/B_images.png/download10.png" alt="Custom Service"
+          style="width:100%; height:220px; object-fit:cover;">
+        <div style="padding:16px 18px;">
+          <h5 style="font-size:20px; color:#6B1E1E; margin-bottom:6px;">Custom Service</h5>
+          <p style="font-size:15px; color:#3B2A22; margin:0;">
+            Our team is polite, attentive, and always ready to help, whether you’re choosing a cake,
+            placing a custom order, or just stopping by for a snack.
+          </p>
+        </div>
+      </div>
+
+      <!-- Box 2 -->
+      <div onmouseover="this.style.boxShadow='0 10px 28px rgba(107,30,30,0.28), 0 0 18px rgba(184,78,78,0.22)';"
+        onmouseout="this.style.boxShadow='inset 0 0 0 rgba(0,0,0,0)';"
+        style="width:calc(50% - 10px); background:#FFFFFF; border-radius:16px; overflow:hidden;
+                  box-shadow:inset 0 0 0 rgba(0,0,0,0); transition:box-shadow .35s ease; text-align:center; border:1px solid rgba(0,0,0,.06);">
+        <img src="/B_images.png/download9.png" alt="Cooperative Staff"
+          style="width:100%; height:220px; object-fit:cover;">
+        <div style="padding:16px 18px;">
+          <h5 style="font-size:20px; color:#6B1E1E; margin-bottom:6px;">Cooperative Staff</h5>
+          <p style="font-size:15px; color:#3B2A22; margin:0;">
+            Our staff is more than a team — they are family, serving with passion and skill.
+          </p>
+        </div>
+      </div>
+
+      <!-- Box 3 -->
+      <div onmouseover="this.style.boxShadow='0 10px 28px rgba(107,30,30,0.28), 0 0 18px rgba(184,78,78,0.22)';"
+        onmouseout="this.style.boxShadow='inset 0 0 0 rgba(0,0,0,0)';"
+        style="width:calc(50% - 10px); background:#FFFFFF; border-radius:16px; overflow:hidden;
+                  box-shadow:inset 0 0 0 rgba(0,0,0,0); transition:box-shadow .35s ease; text-align:center; border:1px solid rgba(0,0,0,.06);">
+        <img src="/B_images.png/download8.png" alt="Our Cooking Area"
+          style="width:100%; height:220px; object-fit:cover;">
+        <div style="padding:16px 18px;">
+          <h5 style="font-size:20px; color:#6B1E1E; margin-bottom:6px;">Our Cooking Area</h5>
+          <p style="font-size:15px; color:#3B2A22; margin:0;">
+            A clean, organized, and well-equipped kitchen for perfect results every time.
+          </p>
+        </div>
+      </div>
+
+      <!-- Box 4 -->
+      <div onmouseover="this.style.boxShadow='0 10px 28px rgba(107,30,30,0.28), 0 0 18px rgba(184,78,78,0.22)';"
+        onmouseout="this.style.boxShadow='inset 0 0 0 rgba(0,0,0,0)';"
+        style="width:calc(50% - 10px); background:#FFFFFF; border-radius:16px; overflow:hidden;
+                  box-shadow:inset 0 0 0 rgba(0,0,0,0); transition:box-shadow .35s ease; text-align:center; border:1px solid rgba(0,0,0,.06);">
+        <img src="/B_images.png/seating-area.png" alt="Seating Area"
+          style="width:100%; height:220px; object-fit:cover;">
+        <div style="padding:16px 18px;">
+          <h5 style="font-size:20px; color:#6B1E1E; margin-bottom:6px;">Seating Area</h5>
+          <p style="font-size:15px; color:#3B2A22; margin:0;">
+            A cozy and welcoming place to relax, enjoy coffee, or share a cake.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- /FEATURE BOXES -->
+
+    <!-- CIRCLE IMAGE CAROUSEL (20 images, 5 per slide, auto) -->
+    <div id="multiImageCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000"
+      style="max-width:1200px; margin:24px auto;">
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div style="display:flex; justify-content:center; gap:22px; padding:20px 0; background:#FDEDE7;">
+            <!-- 1-5 -->
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/back.png" style="width:140px; height:140px; border-radius:50%; object-fit:cover;
+                          box-shadow:0 6px 14px rgba(0,0,0,.15); transition:.3s;"
+                onmouseover="this.style.transform='scale(1.1)';this.style.boxShadow='0 12px 24px rgba(0,0,0,.3)';"
+                onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 6px 14px rgba(0,0,0,.15)';"
+                alt="Item 1">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 1</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Small description</p>
+            </div>
+
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/image2.png" style="width:140px; height:140px; border-radius:50%; object-fit:cover;
+                          box-shadow:0 6px 14px rgba(0,0,0,.15); transition:.3s;"
+                onmouseover="this.style.transform='scale(1.1)';this.style.boxShadow='0 12px 24px rgba(0,0,0,.3)';"
+                onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 6px 14px rgba(0,0,0,.15)';"
+                alt="Item 2">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 2</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Small description</p>
+            </div>
+
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/image4.png" style="width:140px; height:140px; border-radius:50%; object-fit:cover;
+                          box-shadow:0 6px 14px rgba(0,0,0,.15); transition:.3s;"
+                onmouseover="this.style.transform='scale(1.1)';this.style.boxShadow='0 12px 24px rgba(0,0,0,.3)';"
+                onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 6px 14px rgba(0,0,0,.15)';"
+                alt="Item 3">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 3</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Small description</p>
+            </div>
+
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/image5.png" style="width:140px; height:140px; border-radius:50%; object-fit:cover;
+                          box-shadow:0 6px 14px rgba(0,0,0,.15); transition:.3s;"
+                onmouseover="this.style.transform='scale(1.1)';this.style.boxShadow='0 12px 24px rgba(0,0,0,.3)';"
+                onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 6px 14px rgba(0,0,0,.15)';"
+                alt="Item 4">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 4</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Small description</p>
+            </div>
+
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/images1.png" style="width:140px; height:140px; border-radius:50%; object-fit:cover;
+                          box-shadow:0 6px 14px rgba(0,0,0,.15); transition:.3s;"
+                onmouseover="this.style.transform='scale(1.1)';this.style.boxShadow='0 12px 24px rgba(0,0,0,.3)';"
+                onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 6px 14px rgba(0,0,0,.15)';"
+                alt="Item 5">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 5</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Small description</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div style="display:flex; justify-content:center; gap:22px; padding:20px 0; background:#FDEDE7;">
+            <!-- 6-10 -->
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/images2.png"
+                style="width:140px; height:140px; border-radius:50%; object-fit:cover;" alt="Item 6">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 6</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Small description</p>
+            </div>
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/images3.png"
+                style="width:140px; height:140px; border-radius:50%; object-fit:cover;" alt="Item 7">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 7</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Small description</p>
+            </div>
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/images4.png"
+                style="width:140px; height:140px; border-radius:50%; object-fit:cover;" alt="Item 8">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 8</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Small description</p>
+            </div>
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/images5.png"
+                style="width:140px; height:140px; border-radius:50%; object-fit:cover;" alt="Item 9">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 9</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Small description</p>
+            </div>
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/images6.png"
+                style="width:140px; height:140px; border-radius:50%; object-fit:cover;" alt="Item 10">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 10</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Small description</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+          <div style="display:flex; justify-content:center; gap:22px; padding:20px 0; background:#FDEDE7;">
+            <!-- 11-15 -->
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/images7.png"
+                style="width:140px; height:140px; border-radius:50%; object-fit:cover;" alt="Item 11">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 11</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Desc</p>
+            </div>
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/images8.png"
+                style="width:140px; height:140px; border-radius:50%; object-fit:cover;" alt="Item 12">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 12</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Desc</p>
+            </div>
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/images9.png"
+                style="width:140px; height:140px; border-radius:50%; object-fit:cover;" alt="Item 13">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 13</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Desc</p>
+            </div>
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/images10.png"
+                style="width:140px; height:140px; border-radius:50%; object-fit:cover;" alt="Item 14">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 14</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Desc</p>
+            </div>
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/images11.png"
+                style="width:140px; height:140px; border-radius:50%; object-fit:cover;" alt="Item 15">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 15</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Desc</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="carousel-item">
+          <div style="display:flex; justify-content:center; gap:22px; padding:20px 0; background:#FDEDE7;">
+            <!-- 16-20 -->
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/download4.png"
+                style="width:140px; height:140px; border-radius:50%; object-fit:cover;" alt="Item 16">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 16</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Desc</p>
+            </div>
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/images1.png"
+                style="width:140px; height:140px; border-radius:50%; object-fit:cover;" alt="Item 17">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 17</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Desc</p>
+            </div>
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/images8.png"
+                style="width:140px; height:140px; border-radius:50%; object-fit:cover;" alt="Item 18">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 18</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Desc</p>
+            </div>
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/fruit_and_juice_main3.png"
+                style="width:140px; height:140px; border-radius:50%; object-fit:cover;" alt="Item 19">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 19</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Desc</p>
+            </div>
+            <div style="text-align:center; width:160px;">
+              <img src="/B_images.png/download7.png"
+                style="width:140px; height:140px; border-radius:50%; object-fit:cover;" alt="Item 20">
+              <h5 style="margin:10px 0 2px; font-size:16px; font-weight:700; color:#6B1E1E;">Heading 20</h5>
+              <p style="font-size:13px; color:#6B1E1E; opacity:.9;">Desc</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Prev / Next -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#multiImageCarousel" data-bs-slide="prev"
+        style="filter:invert(1);">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#multiImageCarousel" data-bs-slide="next"
+        style="filter:invert(1);">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <!-- /CAROUSEL -->
+
+  </main>
+
+  <!-- FOOTER (full width) -->
+  <footer style="width:100%; background:linear-gradient(90deg,#6B1E1E,#B84E4E);
+                 color:#F1E1D1; padding:60px 0; box-shadow:0 -5px 25px rgba(0,0,0,0.5);">
+    <div class="container">
+      <div class="row gy-5">
+        <!-- Company Info -->
+        <div class="col-lg-5 col-md-6">
+          <h3 style="font-weight:800; color:#E6B980; margin-bottom:18px;">Bake House</h3>
+          <p style="font-size:15px; line-height:1.9; margin:0;">
+            We craft <strong>delicious cakes, breads, and cookies</strong> with love
+            and the finest ingredients. Your satisfaction is our recipe for success.
+          </p>
+          <div class="mt-3">
+            <a href="#" class="me-3" style="color:#E6B980; font-size:22px;"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="me-3" style="color:#E6B980; font-size:22px;"><i class="bi bi-instagram"></i></a>
+            <a href="#" style="color:#E6B980; font-size:22px;"><i class="bi bi-twitter"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-lg-3 col-md-6">
+          <h5 style="color:#E6B980; margin-bottom:18px;">Quick Links</h5>
+          <ul class="list-unstyled" style="margin:0;">
+            <li><a href="/Bakery.html/Home.html" class="text-decoration-none" style="color:#F1E1D1;">Home</a></li>
+            <li><a href="/Bakery.html/Menu.html" class="text-decoration-none" style="color:#F1E1D1;">Menu</a></li>
+            <li><a href="/Bakery.html/About.html" class="text-decoration-none" style="color:#F1E1D1;">About Us</a></li>
+            <li><a href="/Bakery.html/Contact.html" class="text-decoration-none" style="color:#F1E1D1;">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Products -->
+        <div class="col-lg-4 col-md-6">
+          <h5 style="color:#E6B980; margin-bottom:18px;">Our Products</h5>
+          <ul class="list-unstyled" style="margin:0;">
+            <li><a href="/Bakery.html/refrsher.html" class="text-decoration-none" style="color:#F1E1D1;">Cakes</a></li>
+            <li><a href="/Bakery.html/brownies.html" class="text-decoration-none" style="color:#F1E1D1;">Brownie</a>
+            </li>
+            <li><a href="/Bakery.html/cookies.html" class="text-decoration-none" style="color:#F1E1D1;">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr style="border-color:rgba(255,255,255,0.2); margin:32px 0;">
+      <p class="text-center mb-0" style="font-size:14px; color:#F1E1D1;">
+        &copy; 2025 <strong style="color:#E6B980;">Bake House</strong>. All rights reserved.
+      </p>
+    </div>
+  </footer>
+  <!-- /FOOTER -->
+
+  <!-- Bootstrap JS (single include) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
